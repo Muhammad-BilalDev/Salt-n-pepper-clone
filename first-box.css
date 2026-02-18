@@ -1,0 +1,339 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.first-cards-main-box {
+
+    width: 100%;
+    background-color: black;
+    color: white;
+    height: 95vh;
+    padding-top: 8vh;
+}
+
+.first-box-main {
+    display: flex;
+    justify-content: center;
+}
+
+.first-box-one {
+    margin-top: 20px;
+    font-family: "Zalando Sans Expanded", sans-serif;
+    text-align: center;
+}
+
+.top-text-size {
+    /* font-size: x-large; */
+    font-family: 'Futurak';
+    font-style: normal;
+    font-weight: bolder;
+    font-size: 52px;
+    line-height: 62px;
+    color: #FFFFFF;
+
+}
+
+.top-text-box-last {
+    color: rgb(148, 146, 145);
+}
+
+.cards-frist {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding-top: 3vh;
+
+}
+
+.card-main-box-image>img {
+    padding-top: 20px;
+    width: 200px;
+}
+
+.card-main-box-image {
+    width: 280px;
+    height: 24vh;
+    background-color: white;
+    margin-bottom: 17px;
+    object-fit: cover;
+    border-radius: 5px;
+
+}
+
+.card-main-box {
+    width: 280px;
+    height: 35vh;
+    text-align: center;
+
+}
+
+.card-button {
+    width: 120px;
+    height: 40px;
+    border-radius: 25px;
+    background-color: transparent;
+    color: white;
+    border: 1.5px solid rgb(92, 91, 89);
+}
+
+/* @media only screen and (max-width: 576px) { */
+@media only screen and (max-width: 576px) {
+    .first-cards-main-box {
+        /* height: 68vh; */
+        height: 100vh;
+        /* height: 10vh; */
+        padding-bottom: 0px;
+
+        padding-top: 0px;
+
+    }
+
+
+    .card-button {
+        margin-top: 8px;
+    }
+
+    .text-size-first-box {
+        /* font-size: large; */
+    }
+
+    .first-box-one {
+        width: 100%;
+    }
+
+    .top-text-box-last {
+        width: 80%;
+    }
+
+    .top-text-size {
+        font-size: x-large;
+        line-height: 10px;
+
+    }
+
+    .card-box-one {
+        width: 280px;
+        height: 20vh;
+        text-align: center;
+
+    }
+
+    .card-main-box-image {
+        width: 270px;
+        height: 19vh;
+    }
+
+    .card-main-box-image>img {
+        width: 200px;
+        height: 10vh;
+        padding: 0px;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .card-box-last {
+        display: none;
+    }
+
+    .card-box-one img {
+        width: 3000px;
+    }
+
+    .first-cards-main-box {
+        height: 50vh;
+        padding-top: 4vh;
+    }
+
+    .cards-frist {
+        width: 75%;
+    }
+
+    .cards-frist {
+
+        margin: auto;
+    }
+
+
+    .card-main-box-image {
+        width: 200px;
+    }
+
+    .card-main-box-image img {
+        width: 150px;
+    }
+
+    .top-text-box-last {
+        width: 100%;
+        font-family: sans-serif;
+    }
+
+    .card-box-four,
+    .card-box-two {
+        display: none;
+
+    }
+
+    .card-box-one {
+        display: flex;
+        flex-direction: column;
+        /* justify-content: center; */
+        width: 100%;
+        align-items: center;
+        text-align: center;
+    }
+
+    .card-main-box-image {
+        width: 270px;
+        height: 16vh;
+    }
+
+    .card-main-box-image>img {
+        width: 260px;
+        height: 14vh;
+        padding: 10px;
+    }
+}
+
+@media only screen and (max-width: 992px) {
+    .card-box-last {
+        display: none;
+    }
+
+    .card-box-one img {
+        width: 3000px;
+    }
+
+    .first-cards-main-box {
+        height: 50vh;
+        padding-top: 4vh;
+    }
+
+    .cards-frist {
+        width: 75%;
+    }
+
+    .cards-frist {
+
+        margin: auto;
+    }
+
+
+    .card-main-box-image {
+        width: 200px;
+    }
+
+    .card-main-box-image img {
+        width: 150px;
+    }
+
+    .top-text-box-last {
+        width: 100%;
+        font-family: sans-serif;
+    }
+
+    .card-box-four,
+    .card-box-two {
+        display: none;
+
+    }
+
+    .card-box-one {
+        display: flex;
+        flex-direction: column;
+        /* justify-content: center; */
+        width: 100%;
+        align-items: center;
+        text-align: center;
+    }
+
+    .card-main-box-image {
+        width: 270px;
+        height: 16vh;
+    }
+
+    .card-main-box-image>img {
+        width: 260px;
+        height: 14vh;
+        padding: 10px;
+    }
+}
+
+@media only screen and (max-width:1200px) {
+    .first-cards-main-box {
+
+        width: 100%;
+        background-color: black;
+        color: white;
+        /* height: 95vh; */
+        height: auto;
+        padding-bottom: 5vh;
+        padding-top: 8vh;
+    }
+
+    .first-box-main {
+        display: flex;
+        justify-content: center;
+    }
+
+    .first-box-one {
+        margin-top: 20px;
+        font-family: "Zalando Sans Expanded", sans-serif;
+        text-align: center;
+    }
+
+    .top-text-size {
+        /* font-size: x-large; */
+        font-family: 'Futurak';
+        font-style: normal;
+        font-weight: bolder;
+        font-size: 52px;
+        line-height: 62px;
+        color: #FFFFFF;
+
+    }
+
+    .top-text-box-last {
+        color: rgb(148, 146, 145);
+    }
+
+    .cards-frist {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        padding-top: 3vh;
+
+    }
+
+    .card-main-box-image>img {
+        padding-top: 20px;
+        width: 220px;
+        height: 15vh;
+    }
+
+    .card-main-box-image {
+        width: 240px;
+        height: 18vh;
+        background-color: white;
+        margin-bottom: 17px;
+        object-fit: cover;
+        border-radius: 5px;
+
+    }
+
+    .card-main-box {
+        width: 250px;
+        height: 25vh;
+        text-align: center;
+
+    }
+
+    .card-button {
+        width: 120px;
+        height: 40px;
+        border-radius: 25px;
+        background-color: transparent;
+        color: white;
+        border: 1.5px solid rgb(92, 91, 89);
+    }
+}
